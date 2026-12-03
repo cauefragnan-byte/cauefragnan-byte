@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Cau%C3%AA_Fragnan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cau%C3%AA-fragnan-79a133326/)
 [![GitHub](https://img.shields.io/badge/GitHub-cauefragnan--byte-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cauefragnan-byte)
 [![Status](https://img.shields.io/badge/Status-Aberto%20a%20Est%C3%A1gio%20em%20Dados%20%26%20BI-2EA44F?style=for-the-badge)](https://www.linkedin.com/in/cau%C3%AA-fragnan-79a133326/)
-[![Hackathon](https://img.shields.io/badge/Hackathon-2%C2%BA%20Lugar%20Universit%C3%A1rio-F59E0B?style=for-the-badge)](https://www.linkedin.com/in/cau%C3%AA-fragnan-79a133326/)
+[![Hackathon](https://img.shields.io/badge/Hackathon-2%C2%BA%20Lugar%20Universit%C3%A1rio-F59E0B?style=for-the-badge)]([https://www.linkedin.com/in/cau%C3%AA-fragnan-79a133326/](https://lnkd.in/p/diiMRbdT))
 
 </div>
 
